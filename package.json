@@ -1,0 +1,12 @@
+{
+  "name": "skillsphere-idp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nine-Box talent assessment and individual development planning demo",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test",
+    "build": "npm --prefix frontend run build"
+  }
+}
