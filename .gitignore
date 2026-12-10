@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+frontend/dist/
+backend/dist/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Local database files and SQLite sidecars
+backend/data/*.sqlite
+backend/data/*.sqlite-*
+*.db
+*.sqlite
+
+# Logs, editor and OS files
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
